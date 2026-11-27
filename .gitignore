@@ -1,0 +1,7 @@
+# Konfigurasi lokal, tiap orang punya sendiri
+config.properties
+
+target/
+out/
+.idea/
+*.iml
